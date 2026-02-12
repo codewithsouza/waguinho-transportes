@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waguinho Transportes - Tradição, Inovação e Excelência</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <a href="#inicio" class="logo" style="text-decoration: none; color: inherit;">
+            <span class="logo-text">WAGUINHO</span>
+            <span class="logo-subtitle">TRANSPORTES</span>
+          </a>
+
+          <button class="mobile-menu-toggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+
+          <ul class="nav-menu">
+            <li class="nav-item dropdown">
+              <a href="#historia">História</a>
+              <span class="dropdown-arrow">▼</span>
+            </li>
+            <li class="nav-item dropdown">
+              <a href="#servicos">Serviços</a>
+              <span class="dropdown-arrow">▼</span>
+            </li>
+            <li class="nav-item">
+              <a href="#onde-atendemos">Transporte Escolar</a>
+            </li>
+            <li class="nav-item">
+              <a href="perguntas-frequentes.html">Perguntas Frequentes</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contato">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section (do primeiro: com orçamento do lado) -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Waguinho Transportes – Tradição, inovação e excelência em transporte</h1>
+          <p class="hero-description text-max">
+            A Waguinho Transportes é referência em transporte no Sudeste do Brasil.
+            Atuamos com transporte escolar, fretamento em van ou ônibus e transporte
+            para sítios no final de semana, com experiência e compromisso com a qualidade.
+          </p>
+          <button class="cta-button" id="cta-solicite">
+            Solicite um atendimento
+          </button>
+        </div>
+
+        <div class="hero-form">
+          <div class="form-card">
+            <h2 class="form-title">Receba um orçamento</h2>
+            <p class="form-subtitle">Informe os detalhes de acordo com o serviço desejado</p>
+
+            <form id="orcamento-form">
+              <div class="form-group">
+                <label for="finalidade">Finalidade da locação</label>
+                <select id="finalidade" name="finalidade" required>
+                  <option value="">Selecione</option>
+                  <option value="escolar">Transporte Escolar</option>
+                  <option value="final-semana">Viagens de Final de Semana</option>
+                  <option value="eventos">Eventos</option>
+                  <option value="turismo">Turismo/Excursões</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: João da Silva" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">E-mail</label>
+                  <input type="email" id="email" name="email" placeholder="Ex: seuemail@email.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="telefone">Telefone</label>
+                  <input type="tel" id="telefone" name="telefone" placeholder="Ex: (xx) xxxx-xxxx" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="local-embarque">Local de embarque</label>
+                <input type="text" id="local-embarque" name="local-embarque" placeholder="Local de embarque" required>
+              </div>
+
+              <div class="form-group">
+                <label for="destino">Retorno / Destino</label>
+                <input type="text" id="destino" name="destino" placeholder="Local de destino" required>
+              </div>
+
+              <button type="submit" class="submit-button">Enviar solicitação</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Imagem do ônibus (ajuste o caminho se precisar) -->
+    <div class="bus-image">
+      <img src="assets/bus-hero.png" alt="Ônibus Waguinho Transportes" class="bus-img">
+    </div>
+  </section>
+
+  <!-- SERVIÇOS (estrutura do primeiro, conteúdo pedido do segundo) -->
+  <section class="services-main" id="servicos">
+    <div class="container">
+      <div class="section-head-centered">
+        <span class="kicker">NOSSOS SERVIÇOS</span>
+        <h2 class="title-pro">Especialistas em transporte escolar e viagens de lazer</h2>
+        <p class="desc-pro">
+          Com anos de experiência no mercado, oferecemos soluções completas de transporte
+          com segurança, conforto e pontualidade garantidos.
+        </p>
+      </div>
+
+      <div class="services-main-grid">
+        <!-- Transporte Escolar -->
+        <article class="service-main-card">
+          <div class="service-main-content">
+            <div class="service-main-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                <path d="M8 7h8M8 11h8M8 15h5"/>
+              </svg>
+            </div>
+
+            <h3>Transporte Escolar</h3>
+            <p class="service-main-desc">
+              Garantimos a segurança e o conforto dos estudantes com rotas planejadas,
+              horários pontuais e equipe especializada em transporte escolar.
+            </p>
+
+            <div class="service-features-list">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Rotas Programadas</strong>
+                  <span>Itinerários fixos e otimizados para cada aluno</span>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Motoristas Qualificados</strong>
+                  <span>Profissionais treinados e com experiência em transporte escolar</span>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Segurança Total</strong>
+                  <span>Veículos com cintos de segurança e rastreamento em tempo real</span>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Comunicação Direta</strong>
+                  <span>Canal direto com pais e responsáveis</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-main-cta">
+              <a href="#contato" class="btn-primary-large">
+                <span>Solicitar orçamento</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a href="#contato" class="btn-ghost-large">Ver veículos disponíveis</a>
+            </div>
+          </div>
+
+          <div class="service-main-image">
+            <!-- ajuste o arquivo -->
+            <img src="assets/transporte1.jpg" alt="Transporte Escolar">
+          </div>
+        </article>
+
+        <!-- Viagens de Final de Semana (conteúdo do segundo) -->
+        <article class="service-main-card reverse">
+          <div class="service-main-content">
+            <div class="service-main-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+                <path d="M5 12h3M16 12h3"/>
+              </svg>
+            </div>
+
+            <h3>Viagens de Final de Semana</h3>
+            <p class="service-main-desc">
+              Leve sua família ou grupo de amigos para sítios, chácaras e fazendas com total conforto e tranquilidade.
+              Perfeito para momentos de lazer e confraternização.
+            </p>
+
+            <div class="service-features-list">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Flexibilidade Total</strong>
+                  <span>Ida e volta no mesmo dia ou com pernoite</span>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Veículos Adequados</strong>
+                  <span>Van ou ônibus de acordo com o tamanho do grupo</span>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <div>
+                  <strong>Roteiro Personalizado</strong>
+                  <span>Planejamos juntos o melhor trajeto e horários</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-main-cta">
+              <a href="#contato" class="btn-primary-large">
+                <span>Solicitar orçamento</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a href="#contato" class="btn-ghost-large">Ver veículos disponíveis</a>
+            </div>
+          </div>
+
+          <div class="service-main-image">
+            <!-- ajuste o arquivo -->
+            <img src="assets/transporte2.webp" alt="Viagens de Final de Semana">
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Onde atendemos - Transporte Escolar (Escolas e Regiões) -->
+  <section class="coverage-section" id="onde-atendemos">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Onde atendemos</span>
+        <h2 class="section-title">Transporte Escolar</h2>
+        <p class="section-desc">Atendemos diversas escolas e regiões de Belo Horizonte e região. Confira abaixo.</p>
+      </div>
+      <div class="coverage-grid">
+        <article class="coverage-card">
+          <div class="coverage-card-image">
+            <h3>Escolas</h3>
+          </div>
+          <ul class="coverage-card-list">
+            <li>Colégio Tiradentes - Unid. Santa Tereza</li>
+            <li>E. E. Sandoval de Azevedo</li>
+            <li>E. M. Prof.º Lourenço de Oliveira (EMPLO)</li>
+            <li>E. M. Emídio Beirutto</li>
+            <li>E. E. Marechal Theodoro da Fonseca</li>
+            <li>Colégio Frederico Ozanam</li>
+            <li>Colégio Máximus</li>
+            <li>E. E. Assis Chateaubriand</li>
+            <li>E. E. Barão de Macaúbas</li>
+            <li>E. E. Instituto Agronômico</li>
+            <li>Colégio Abgar Renault</li>
+          </ul>
+        </article>
+        <article class="coverage-card">
+          <div class="coverage-card-image">
+            <h3>Regiões e Bairros</h3>
+          </div>
+          <ul class="coverage-card-list">
+            <li>Santa Inês</li>
+            <li>São Marcos</li>
+            <li>Goiânia</li>
+            <li>Nazaré</li>
+            <li>Vista do Sol</li>
+            <li>Jardim Vitória</li>
+            <li>Vitória</li>
+            <li>Pousada</li>
+            <li>Paulo VI</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (do primeiro) -->
+  <section class="contact" id="contato">
+    <div class="contact-bg"></div>
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2 class="contact-title">Entre em contato</h2>
+          <p class="contact-subtitle">
+            Estamos prontos para atender você e oferecer a melhor solução em fretamento
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Endereço</h4>
+                <p>Av. Principal, 1000 - Centro<br>Belo Horizonte, MG - CEP 30000-000</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Telefone</h4>
+                <p>(31) 3333-3333<br>(31) 99999-9999</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>E-mail</h4>
+                <p>contato@waguinhotransportes.com.br<br>comercial@waguinhotransportes.com.br</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <h4>Siga-nos</h4>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="contact-form" class="contact-form">
+            <h3 class="form-heading">Envie sua mensagem</h3>
+
+            <div class="form-group">
+              <label for="contact-nome">Nome completo *</label>
+              <input type="text" id="contact-nome" name="nome" placeholder="Seu nome" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-email">E-mail *</label>
+                <input type="email" id="contact-email" name="email" placeholder="seu@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-telefone">Telefone *</label>
+                <input type="tel" id="contact-telefone" name="telefone" placeholder="(00) 00000-0000" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-assunto">Assunto *</label>
+              <select id="contact-assunto" name="assunto" required>
+                <option value="">Selecione um assunto</option>
+                <option value="orcamento">Solicitação de Orçamento</option>
+                <option value="duvidas">Dúvidas sobre Serviços</option>
+                <option value="sugestoes">Sugestões</option>
+                <option value="reclamacoes">Reclamações</option>
+                <option value="parcerias">Parcerias</option>
+                <option value="outros">Outros</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-mensagem">Mensagem *</label>
+              <textarea id="contact-mensagem" name="mensagem" rows="3" placeholder="Descreva sua necessidade ou dúvida..." required></textarea>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="aceite" required>
+                <span>Aceito receber comunicações da Waguinho Transportes</span>
+              </label>
+            </div>
+
+            <button type="submit" class="submit-button">
+              <span>Enviar mensagem</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (do primeiro) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <div class="logo">
+            <span class="logo-text">WAGUINHO</span>
+            <span class="logo-subtitle">TRANSPORTES</span>
+          </div>
+          <p class="footer-description">Tradição, inovação e excelência em transporte</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="perguntas-frequentes.html">Perguntas Frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contato</h4>
+          <ul>
+            <li>contato@waguinhotransportes.com.br</li>
+            <li>(31) 3333-3333</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Waguinho Transportes. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
